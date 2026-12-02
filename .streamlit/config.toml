@@ -1,0 +1,22 @@
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#275950"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF3F1"
+textColor = "#1C2A27"
+linkColor = "#275950"
+borderColor = "#768983"
+dataframeBorderColor = "#D7E2DE"
+dataframeHeaderBackgroundColor = "#EEF3F1"
+showWidgetBorder = true
+baseRadius = "0.75rem"
+buttonRadius = "0.625rem"
+font = "system-ui, sans-serif"
+headingFont = "system-ui, sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#F4F7F6"
+secondaryBackgroundColor = "#FFFFFF"

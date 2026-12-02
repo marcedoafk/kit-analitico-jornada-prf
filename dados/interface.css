@@ -1,0 +1,108 @@
+:root {
+    --kit-space-1: 0.25rem;
+    --kit-space-2: 0.5rem;
+    --kit-space-3: 0.75rem;
+    --kit-space-4: 1rem;
+    --kit-space-6: 1.5rem;
+    --kit-space-8: 2rem;
+    --kit-space-12: 3rem;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 88rem;
+    padding: var(--kit-space-6) var(--kit-space-8) var(--kit-space-12);
+}
+
+.st-key-cabecalho_kit {
+    padding-block: var(--kit-space-2) var(--kit-space-4);
+}
+
+.st-key-cabecalho_kit h1 {
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    padding-block: 0;
+}
+
+.st-key-cabecalho_kit p {
+    max-width: 58ch;
+    margin-block: 0;
+    color: var(--kit-discreto);
+    font-size: 0.875rem;
+}
+
+.st-key-cabecalho_kit .kit-identificador {
+    color: var(--kit-acao);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.015em;
+}
+
+.st-key-navegacao_kit [role="tablist"] {
+    gap: var(--kit-space-1);
+}
+
+.st-key-navegacao_kit [role="tab"] {
+    min-height: 2.75rem;
+    padding-inline: var(--kit-space-2);
+    font-weight: 600;
+}
+
+.st-key-navegacao_kit [role="tab"] p {
+    font-size: 0.875rem;
+}
+
+.st-key-navegacao_kit [role="tabpanel"] {
+    padding-block-start: var(--kit-space-4);
+}
+
+.st-key-navegacao_kit h2 {
+    font-size: clamp(1.375rem, 2.5vw, 1.625rem);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+[data-testid="stMetricValue"] {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.025em;
+}
+
+[data-testid="stSidebar"] h2 {
+    font-size: 1.125rem;
+    letter-spacing: -0.015em;
+}
+
+.st-key-navegacao_kit :is(button, [role="tab"]):focus-visible,
+[data-testid="stSidebar"] button:focus-visible {
+    outline: 2px solid var(--kit-acao);
+    outline-offset: -3px;
+}
+
+.st-key-navegacao_kit button[data-testid="stBaseButton-primary"]:focus-visible {
+    outline-color: var(--kit-papel);
+}
+
+.st-key-navegacao_kit button:not(:disabled):active {
+    transform: scale(0.98);
+}
+
+@media (max-width: 48rem) {
+    [data-testid="stMainBlockContainer"] {
+        padding-inline: var(--kit-space-4);
+    }
+
+    .st-key-navegacao_kit [role="tablist"] {
+        gap: var(--kit-space-1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .st-key-navegacao_kit button:not(:disabled):active {
+        transform: none;
+    }
+
+    .st-key-navegacao_kit [role="tablist"] *,
+    .st-key-navegacao_kit button {
+        transition: none;
+    }
+}

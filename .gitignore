@@ -1,0 +1,15 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.claude/
+.env
+.env.*
+.streamlit/secrets.toml
+client_secret*.json
+*.pem
+*.key
+parquet/
+resultados/
+acervo/
+*.parquet
